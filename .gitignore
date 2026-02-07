@@ -1,0 +1,17 @@
+# Zig build artifacts
+zig-out/
+.zig-cache/
+
+# macOS
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code
+.claude/
+
+test_file.txt
